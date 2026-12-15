@@ -1,0 +1,8 @@
+method,class,context,training_data,n,n_targets,rho,lo,hi,notes
+negctrl_incontext,empirical,in-context,CD4T train-donor pairs,15972,2137,0.685,0.674,0.694,measured reversal among training donors (upper reference)
+rpe1_empirical,empirical,cross-context,Replogle2022 rpe1 essential CRISPRi,4736,556,0.080,0.052,0.109,measured reversal in RPE1 axis
+CPA_gwps,model,cross-context,gwps K562 (log1p; weak-adv config),13888,1813,0.023,0.006,0.039,collapsed: r2_var~0; median |r|=0.995 across deltas
+GEARS_gwps,model,cross-context,gwps (K562 essential CRISPRi etc),14092,1841,-0.028,-0.046,-0.012,zero-shot; statistically tied with measured K562
+K562_empirical,empirical,cross-context,gwps K562 measured DE,13888,1813,-0.035,-0.051,-0.018,measured reversal in K562 axis
+PDGrapher_A549,model,cross-context,LINCS L1000 shRNA A549,3972,522,-0.046,-0.077,-0.015,forward model Spearman 0.891 on own test; median |r|=0.742
+magnitude_heuristic,heuristic,none,train-donor DE magnitude only,15972,2137,-0.050,-0.065,-0.035,rank by |effect| is significantly anti-correlated with held-out reversal
