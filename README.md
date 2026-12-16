@@ -3,6 +3,8 @@
 Cell-type-selective counterfactual intervention design, and a leakage-proof benchmark
 for signature-reversal ranking of genetic interventions.
 
+**Live leaderboard**: <https://ming1899.github.io/scRevert/> (submission instructions inside)
+
 ## Contents
 - `benchmark/` — the reversal-ranking benchmark: `evaluate.py` (standalone evaluator),
   `leaderboard.csv` (current entries), `data/` (evaluation cache + disease signature).
